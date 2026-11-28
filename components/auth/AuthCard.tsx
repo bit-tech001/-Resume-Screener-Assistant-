@@ -27,7 +27,7 @@ export default function AuthCard({
 
           <div className="text-left">
             <h1 className="text-base font-bold text-slate-900">
-              Synthweb
+             Resumizer
             </h1>
             <p className="text-xs text-slate-500">
               Resume Screener AI
